@@ -13,4 +13,4 @@
 |9|What should be the cost of machine?|around 3000 - 4000|||yes|
 |10|Which types of seed would you like to sow?|Wheat,Paddy etc|yes|||
 
-Problem Defination: Seed sowing machine should be automatic and can be operated by mobile. It should show the seeds in one direction and machine should be of low weight. The seed container should contain seeds upto 2 kg and water storing capacity should be maximum and should cover maximum area. It should be able run on rough surface. The expenses of machine should be 3000 to 4000.
+Problem Defination: Seed sowing machine should be automatic and can be operated by mobile. It should sow the seeds in one direction and machine should be of low weight. It should have a seed container and should contain seeds upto 2 kg and water storing capacity should be maximum and should cover maximum area. The expenses of machine should be 3000 to 4000.
