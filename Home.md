@@ -1,5 +1,7 @@
-# ED-1
-## *TEAM NUMBER-12*
+# Problem Defination
+## Need statement:
+### 1.1 Question and Answer
+Table 1: Questions and Answer
 |S.NO| Questions| Answers| Objective/Function/Constraint|
 |----|---------|--------|-----------------------------|
 |1|Should the machine be automatic or manual?|machine should be automatic|Objective|
