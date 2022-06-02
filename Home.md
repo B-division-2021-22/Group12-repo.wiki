@@ -7,7 +7,7 @@
 |3|What should be the weight of machine?|it should be of low weight and easy to carry |||yes|
 |4|Should it have seed storage facility?|yes| yes|||
 |5|What should be the size of water tank ?|it should store maximum water|||yes|
-|6|What other features are expected?|it should cover maximum area |||yes|
+|6|What other features are expected?|it should sow with sprinkling water|||yes|
 |7|How many storage compartments should be there?|it should have one compartment|||yes|
 |8|How should the machine be controlled weather with a remote or mobile?|it should be operated by our personal mobile||yes||
 |9|What should be the cost of machine?|around 3000 - 4000|||yes|
