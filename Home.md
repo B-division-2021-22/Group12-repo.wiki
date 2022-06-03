@@ -56,6 +56,21 @@ Table 5:Identified functions
 # Problem defination version 1.3:-
 Design  a  automatic  seed  sowing  machine  ,  which  is   able   to sow seed   in  one  dircetion  and straight, Machine should sow all type of seed, Machine should be of low weight. It should store maximum water ,It should have one seed storage compartment, Cost of the machine should be around 3000-4000.It should sow the seed with sprinkling water, The machine should be operated by using our personal mobile. 
 
-#2.1 Establishing Functions
-Table 1:List of identi
+# 2.1 Establishing Functions
+
+Table 1:List of identified functions
+
+|Sl.No|Functions|
+|----|---------|
+|1|Storing the seeds|
+|2|Seprating the soil|
+|3|Inserting the seed|
+|4|Covering the soil|
+|5|Stroing water|
+|6|Pumping water|
+|7|Sprinkling water|
+
+#
+ 
+
 
