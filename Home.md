@@ -70,7 +70,10 @@ Table 1:List of identified functions
 |6|Pumping water|
 |7|Sprinkling water|
 
-#
+# Function Tree
+
+<img src="https://raw.githubusercontent.com/B-division-2021-22/Group12-repo/1236a664a762b2d87c899cd17ba6df390da078f1/WhatsApp%20Image%202022-06-03%20at%2010.54.26%20PM.jpeg">
+
 
 
  
