@@ -1,4 +1,4 @@
-# Problem Defination
+# 1.Problem Defination
 ## Need statement:
 ### 1.1 Question and Answer
 Table 1: Questions and Answer
@@ -54,9 +54,11 @@ Table 5:Identified functions
 |1|It should sow with sprinkling water|
 |2|It should be operated by our personal mobile|
 # Problem defination version 1.3:-
-Design  a  automatic  seed  sowing  machine  ,  which  is   able   to sow seed   in  one  dircetion  and straight, Machine should sow all type of seed, Machine should be of low weight. It should store maximum water ,It should have one seed storage compartment, Cost of the machine should be around 3000-4000.It should sow the seed with sprinkling water, The machine should be operated by using our personal mobile. 
+Design  a  automatic  seed  sowing  machine  ,  which  is   able   to sow seed   in  one  dircetion  and straight, Machine should sow all type of seed, Machine should be of low weight. It should store maximum water ,It should have one seed storage compartment, Cost of the machine should be around 3000-4000.It should sow the seed with sprinkling water, The machine should be operated by using our personal mobile.
 
-# 2.1 Establishing Functions
+# 2.Conceptual Design and Product Architecture 
+
+## 2.1 Establishing Functions
 
 Table 1:List of identified functions
 
@@ -66,11 +68,11 @@ Table 1:List of identified functions
 |2|Seprating the soil|
 |3|Inserting the seed|
 |4|Covering the soil|
-|5|Stroing water|
+|5|Storing water|
 |6|Pumping water|
 |7|Sprinkling water|
 
-# Function Tree
+## 2.2Function Tree
 
 <img src="https://raw.githubusercontent.com/B-division-2021-22/Group12-repo/1236a664a762b2d87c899cd17ba6df390da078f1/WhatsApp%20Image%202022-06-03%20at%2010.54.26%20PM.jpeg">
 
