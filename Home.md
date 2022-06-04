@@ -80,6 +80,16 @@ Table 1:List of identified functions
      
 <img src="https://user-images.githubusercontent.com/105427653/172021580-f9f30487-53c6-4779-8ecf-73d533db2335.png">
 
+## 2.4 Sub Syestems Identified
+   
+   1.Soil Seperator Unit
+
+   2.Sowing Unit
+
+   3.Sprinkling Unit
+
+   4.Indication
+
 
 
 
