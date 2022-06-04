@@ -65,7 +65,7 @@ Table 1:List of identified functions
 |Sl.No|Functions|
 |----|---------|
 |1|Storing the seeds|
-|2|Seprating the soil|
+|2|Seperating the soil|
 |3|Inserting the seed|
 |4|Covering the soil|
 |5|Storing water|
@@ -75,6 +75,11 @@ Table 1:List of identified functions
 ## 2.2Function Tree
 
 <img src="https://raw.githubusercontent.com/B-division-2021-22/Group12-repo/1236a664a762b2d87c899cd17ba6df390da078f1/WhatsApp%20Image%202022-06-03%20at%2010.54.26%20PM.jpeg">
+
+## 2.3Functional Clustering
+     
+<img src="https://user-images.githubusercontent.com/105427653/172021580-f9f30487-53c6-4779-8ecf-73d533db2335.png">
+
 
 
 
