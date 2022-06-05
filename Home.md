@@ -32,7 +32,7 @@ Table 3: Objectives identfied
 |2|Sowing of seed should be done straight|
 |3|It should sow all type of seed|
 # Problem definition version 1.1:-
-Design  a  automatic  seed  sowing  machine  ,  which  is   able   to sow seed   in  one  dircetion  and straight, Machine should sow all type of seed, Machine should be of low weight. 
+Design  an  automatic  seed  sowing  machine  ,  which  is  able to sow the seeds in a straight line and in one direction and it should also sow the seeds of all types and it should be light weighted . 
 
 # 1.4 Identify Constraints
 step 1:Prepare a list of design constraints
@@ -45,7 +45,7 @@ Table 4:Identified Constraints
 |3|It should have one storage compartment|
 |4|Cost of the machine should be around 3000-4000|
 # Problem definition version 1.2:-
-Design  a  automatic  seed  sowing  machine  ,  which  is   able   to sow seed   in  one  dircetion  and straight, Machine should sow all type of seed, Machine should be of low weight.It should store maximum water ,It shhould have one seed storage compartment, Cost of the machine should be around 3000-4000. 
+Design  an  automatic  seed  sowing  machine  ,  which  is  able to sow the seeds in a straight line and in one direction and it should also sow the seeds of all types and it should be light weighted .It should store maximum water ,It should have one seed storage compartment, Cost of the machine should be around 3000-4000. 
 # 1.5 Establish Functions
 step 1:Prepare a list of design functions
 Table 5:Identified functions
@@ -54,7 +54,7 @@ Table 5:Identified functions
 |1|It should sow with sprinkling water|
 |2|It should be operated by our personal mobile|
 # Problem defination version 1.3:-
-Design  a  automatic  seed  sowing  machine  ,  which  is   able   to sow seed   in  one  dircetion  and straight, Machine should sow all type of seed, Machine should be of low weight. It should store maximum water ,It should have one seed storage compartment, Cost of the machine should be around 3000-4000.It should sow the seed with sprinkling water, The machine should be operated by using our personal mobile.
+Design  a  automatic  seed  sowing  machine  ,  which  is  able to sow the seeds in a straight line and in one direction and it should also sow the seeds of all types and it should be light weighted .It should store maximum water ,It should have one seed storage compartment and Cost of the machine should be around 3000-4000.It should sow the seed with sprinkling water, The machine should be operated by using mobile.
 
 # 2.Conceptual Design and Product Architecture 
 
