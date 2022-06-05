@@ -93,8 +93,8 @@ Table 1:List of identified functions
 # 2.4 Establishing Means- Morphological Chart
 |sl.no|Functions|Mean1|Mean2|Mean3|Mean4|
 |----|---------|-----|-----|-----|-----|
-|1Store the seed|box
-![box](https://user-images.githubusercontent.com/105427776/172039964-eade8ecf-a70c-48cb-81f6-e25b522d3b35.jpg)
+|1Store the seed|box <img src="https://user-images.githubusercontent.com/105427776/172039964-eade8ecf-a70c-48cb-81f6-e25b522d3b35.jpg">
+
 
 
 
