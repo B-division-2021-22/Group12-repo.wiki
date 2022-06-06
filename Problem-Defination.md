@@ -1,0 +1,58 @@
+# 1.Problem Defination
+## Need statement:
+Farmer wants a machine to sow seeds and sprinkle water automatically and autonomously. 
+### 1.1 Question and Answer
+Table 1: Questions and Answer
+|S.NO| Questions| Answers| Objective/Function/Constraint|
+|----|---------|--------|-----------------------------|
+|1|Should the machine be automatic or manual?|machine should be automatic |Objective|
+|2|What type of sowing should be done straight or sprinkled?|it should be done straight |Objective|
+|3|What should be the weight of machine?|it should be of low weight and easy to carry |Constraint|
+|4|Should it have seed storage facility?|yes| Objective|
+|5|What should be the size of water tank ?|it should store maximum water| Constraint|
+|6|What other features are expected?|it should sow with sprinkling water|Function|
+|7|How many storage compartments should be there?|it should have one compartment|Constraint|
+|8|How should the machine be controlled weather with a remote or mobile?|it should be operated by our personal mobile|Function|
+|9|What should be the cost of machine?|around 3000 - 4000|Constraint|
+|10|Which types of seed would you like to sow?|Wheat,Paddy etc|Objective|
+# 1.2 Basic survey and requirements
+Table 2: Observation from a literature survey
+| Sl.No | Observation from surveys | Requirements |
+| ---- | ---------------------- | ------------ |
+|1|weight of Machine |It should be easy to carry and transportable|
+|2|No of Operations |The machine should work fine for atleast 8 to 10 attempts |
+|3|Cost|Machine should be built with minimum budget|
+|4|Materials to be used|Material to build,must be non toxic and light weight|
+# 1.3 Identifying client's objectives
+step 1:Prapare a list of design objectives
+ 
+Table 3: Objectives identfied
+|sl.No|Objectives|
+|-----|----------|
+|1|Machine should be automatic|
+|2|Sowing of seed should be done straight|
+|3|It should sow all type of seed|
+# Problem definition version 1.1:-
+Design  an  automatic  seed  sowing  machine  ,  which  is  able to sow the seeds in a straight line and in one direction and it should also sow the seeds of all types and it should be light weighted . 
+
+# 1.4 Identify Constraints
+step 1:Prepare a list of design constraints
+
+Table 4:Identified Constraints
+|Sl.No|Constraints|
+|----|-----------|
+|1|Machine should be less weighted|
+|2|It should store maximum water|
+|3|It should have one storage compartment|
+|4|Cost of the machine should be around 3000-4000|
+# Problem definition version 1.2:-
+Design  an  automatic  seed  sowing  machine  ,  which  is  able to sow the seeds in a straight line and in one direction and it should also sow the seeds of all types and it should be light weighted .It should store maximum water ,It should have one seed storage compartment, Cost of the machine should be around 3000-4000. 
+# 1.5 Establish Functions
+step 1:Prepare a list of design functions
+Table 5:Identified functions
+|Sl.No|Functions|
+|----|---------|
+|1|It should sow with sprinkling water|
+|2|It should be operated by our personal mobile|
+# Problem defination version 1.3:-
+Design  a  automatic  seed  sowing  machine  ,  which  is  able to sow the seeds in a straight line and in one direction and it should also sow the seeds of all types and it should be light weighted .It should store maximum water ,It should have one seed storage compartment and Cost of the machine should be around 3000-4000.It should sow the seed with sprinkling water, The machine should be operated by using mobile.
