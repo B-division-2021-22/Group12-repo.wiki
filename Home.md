@@ -1,5 +1,6 @@
 # 1.Problem Defination
 ## Need statement:
+Farmer wants a machine to sow seeds and sprinkle water automatically and autonomously. 
 ### 1.1 Question and Answer
 Table 1: Questions and Answer
 |S.NO| Questions| Answers| Objective/Function/Constraint|
@@ -19,7 +20,7 @@ Table 2: Observation from a literature survey
 | Sl.No | Observation from surveys | Requirements |
 | ---- | ---------------------- | ------------ |
 |1|weight of Machine |It should be easy to carry and transportable|
-|2|No of Operations |The machine should work fine for atleast      |
+|2|No of Operations |The machine should work fine for atleast 8 to 10 attempts |
 |3|Cost|Machine should be built with minimum budget|
 |4|Materials to be used|Material to build,must be non toxic and light weight|
 # 1.3 Identifying client's objectives
