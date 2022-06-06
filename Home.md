@@ -74,11 +74,12 @@ Table 1:List of identified functions
 
 ## 2.2Function Tree
 
-<img src="https://raw.githubusercontent.com/B-division-2021-22/Group12-repo/1236a664a762b2d87c899cd17ba6df390da078f1/WhatsApp%20Image%202022-06-03%20at%2010.54.26%20PM.jpeg">
+<img src="https://raw.githubusercontent.com/B-division-2021-22/Group12-repo/1236a664a762b2d87c899cd17ba6df390da078f1/WhatsApp%20Image%202022-06-03%20at%2010.54.26%20PM.jpeg" width=600>
 
 ## 2.3Functional Clustering
      
-<img src="https://user-images.githubusercontent.com/105427653/172021580-f9f30487-53c6-4779-8ecf-73d533db2335.png">
+<img src="https://user-images.githubusercontent.com/105427653/172186150-18147d7a-7560-4f89-aacd-075500ec3ea9.png" width=600>
+
 
 ## 2.4 Sub Syestems Identified
    
