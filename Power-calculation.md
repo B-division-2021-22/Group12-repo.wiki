@@ -3,7 +3,7 @@
 
 length* breadth* height
 
-30 * 25* 0.4
+30 * 25 * 0.4
 
 V=300cm^3
 
@@ -30,13 +30,34 @@ Mac=0.690kg
 200g=0.2kg
 
 ## Total mass:
-Mac + Mm + Mdw + Mss + Msl= 0.690+1.5+0.1+0.25+0.2
+Mac + Mm + Mdw + Mss + Msl= 0.690+0.625+0.1
 
-Total mass=2.74kg
+Total mass=1.415kg
 
-LSM=2.74/4
+LSM=1.415/4
 
-LSM=0.685
+LSM=0.353
+
+## Force
+
+Coefficient of friction=0.6
+
+Friction = mass * u * FOS
+
+         = 0.353 *  0.6 * 1.5
+
+Friction = 0.3183N
+
+Torque = friction * radius
+
+       = 0.3183 * 5
+
+Torque = 1.59
+
+
+
+
+
 
 
 
