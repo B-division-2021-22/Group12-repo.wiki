@@ -1,5 +1,5 @@
-# Power calculations:
-## 1. Volume of acrylic sheets
+# 4.Power calculations:
+## 4.1 Volume of acrylic sheets
 
 length* breadth* height
 
